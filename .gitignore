@@ -1,0 +1,36 @@
+# Checkpoints (too large for git)
+checkpoints/
+*.pt
+*.bin
+*.safetensors
+
+# Data
+data/
+*.jsonl
+*.parquet
+*.arrow
+
+# Logs
+logs/
+wandb/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+checkpoint-*/
+checkpoints # Ignore the entire checkpoints directory
+__pycache__/
+
+checkpoints/*.pt
+checkpoints/*.bin
+checkpoints/*.safetensors
